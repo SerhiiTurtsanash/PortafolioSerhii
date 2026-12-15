@@ -390,6 +390,34 @@ main {
   margin-bottom: 0.9rem;
 }
 
+.project__list {
+  margin: 0 0 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.project__list li {
+  position: relative;
+  padding-left: 0.9rem;
+  color: var(--text);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.project__list li::before {
+  content: "·";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.project__list strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
 .project__badge {
   position: absolute;
   top: 1rem;

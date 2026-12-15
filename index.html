@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="shortcut icon" href="./assets/img/icon.png" type="image/x-icon">
-    <title>Serhii Turtsanash | Desarrollador Junior Full-Stack</title>
+    <title>Serhii Turtsanash | Desarrollador Full-Stack</title>
 </head>
 <body>
 
@@ -33,11 +33,11 @@
             <div class="hero__text">
                 <p class="hero__kicker">Hola, soy</p>
                 <h1 class="hero__title">Serhii Turtsanash</h1>
-                <p class="hero__sub">Desarrollador Junior Full-Stack · React · React Native (Expo) · Spring Boot</p>
+                <p class="hero__sub">Desarrollador Full-Stack · React · React Native (Expo) · Spring Boot</p>
 
                 <div class="hero__actions">
                     <a href="#projects" class="btn btn--primary">Ver proyectos</a>
-                    <a href="./assets/cv/Serhii_ESPAÑOL.pdf" class="btn btn--ghost" download>Descargar CV</a>
+                    <a href="./assets/cv/CV.pdf" class="btn btn--ghost" download>Descargar CV</a>
                 </div>
 
                 <div class="hero__social">
@@ -48,7 +48,7 @@
             </div>
 
             <div class="hero__img">
-                <img src="assets/img/img.jpg" alt="Serhii Turtsanash">
+                <img src="assets/img/img.png" alt="Serhii Turtsanash">
             </div>
         </section>
 
@@ -59,26 +59,46 @@
             <div class="about">
                 <div class="card about__text">
                     <p>
-                        Soy desarrollador junior full-stack con base en Barcelona. Acabo de terminar el
-                        ciclo de <strong>DAM</strong> (Desarrollo de Aplicaciones Multiplataforma) en el
-                        Institut Poblenou. Mi última experiencia profesional fue como
-                        <strong>QA Automation Engineer</strong> en TVUP Streaming Media (prácticas
-                        dual), donde mantuve frameworks de testing con Selenium y resolví bugs
-                        analizando logs reales.
+                        Soy desarrollador full-stack en Barcelona, titulado en <strong>DAM</strong>
+                        (Desarrollo de Aplicaciones Multiplataforma) por el Institut Poblenou.
                     </p>
                     <p>
-                        Busco mi primera posición como dev donde pueda aportar lo que ya sé (React,
-                        React Native, Spring Boot, Python) y seguir aprendiendo en un equipo serio.
+                        Soy cofundador y desarrollador de <strong>NexonWorks</strong>, donde creamos
+                        webs, automatizaciones y productos SaaS para pymes, como
+                        <strong>NexoNet</strong> (atención al cliente omnicanal) y
+                        <strong>AutoWorkspace</strong>. Además, tengo dos apps propias publicadas en
+                        la App Store: <strong>Marcador</strong> y <strong>Tajo</strong>.
+                    </p>
+                    <p>
+                        Actualmente trabajo como <strong>Internal Tools Engineer</strong> en
+                        Ocaglobal. Empecé digitalizando formularios y, al ver que el proceso era muy
+                        manual, propuse y desarrollé <strong>CSVolter</strong>, una aplicación web
+                        que redujo un trabajo de un mes a un día.
+                    </p>
+                    <p>
+                        Antes pasé por QA Automation en TVUP Streaming Media, trabajando con
+                        Selenium, y eso me hace cuidar mucho la calidad de lo que entrego.
+                    </p>
+                    <p>
+                        Me gusta llevar un producto de la idea a producción, y me interesan los
+                        proyectos donde pueda aportar con React, React Native, Spring Boot o Python
+                        y seguir creciendo en un buen equipo.
                     </p>
                 </div>
 
                 <ul class="facts">
                     <li><strong>Ubicación:</strong> Barcelona, España</li>
-                    <li><strong>Formación:</strong> Titulado en DAM · Institut Poblenou</li>
+                    <li class="facts__group">
+                        <strong>Formación:</strong>
+                        <span>DAM · Institut Poblenou</span>
+                        <span>CFGM Sistemas Microinformáticos y Redes · Institut Poblenou</span>
+                    </li>
                     <li class="facts__group">
                         <strong>Experiencia:</strong>
-                        <span>Co-fundador &amp; Dev Full-Stack · NexonWorks</span>
-                        <span>QA Automation · TVUP</span>
+                        <span>Internal Tools Engineer · Ocaglobal</span>
+                        <span>Cofundador &amp; Desarrollador · NexonWorks</span>
+                        <span>Desarrollador de apps iOS · App Store</span>
+                        <span>QA Automation Engineer · TVUP Streaming Media</span>
                         <span>Técnico de Mantenimiento · Grupotodoplano</span>
                     </li>
                     <li><strong>Idiomas:</strong> ES · CA · UA · RU · EN</li>
@@ -125,8 +145,11 @@
                         <span>Selenium</span>
                         <span>JUnit</span>
                         <span>OpenAI SDK</span>
+                        <span>Google Apps Script</span>
                         <span>Git / GitHub</span>
                         <span>DigitalOcean</span>
+                        <span>Cloudflare Pages</span>
+                        <span>Railway</span>
                         <span>Linux</span>
                     </div>
                 </div>
@@ -138,17 +161,107 @@
             <p class="section__kicker">Cosas reales que he construido</p>
 
             <div class="projects-grid">
+                <article class="card project project--featured">
+                    <span class="project__badge">Privado</span>
+                    <h3 class="project__title">CSVolter</h3>
+                    <p class="project__role">Herramienta interna · Ocaglobal · Full-stack</p>
+                    <p class="project__desc">
+                        Aplicación web que convierte los Excel de protocolos de inspección de
+                        ascensores en los CSV de importación
+                        de formularios de Fieldeas. Antes esos CSV se montaban a mano, con riesgo de
+                        errores; ahora un trabajo de un mes se hace en un día. Es una herramienta
+                        privada de uso interno, por lo que no tiene enlace público.
+                    </p>
+                    <ul class="project__list">
+                        <li><strong>Formato propietario reconstruido:</strong> analicé exportaciones
+                            reales de Fieldeas para reproducir su CSV: preguntas, grupos, validaciones,
+                            condiciones simples y condiciones globales con JSON incrustado y caracteres
+                            escapados.</li>
+                        <li><strong>Motor de condiciones:</strong> traduce la lógica escrita en
+                            lenguaje natural en el Excel («si X es igual a Sí → mostrar Y») a reglas de
+                            Fieldeas. Admite operadores de comparación, listas (es uno de / no es uno de)
+                            y rangos. Si encuentra un operador no soportado, devuelve un error explícito
+                            en lugar de generar un CSV a medias.</li>
+                        <li><strong>Validaciones configurables</strong> desde el propio Excel,
+                            indicando si el inspector puede avanzar o no ante un fallo.</li>
+                        <li><strong>Limpieza de condiciones huérfanas:</strong> elimina
+                            automáticamente las reglas que apuntan a preguntas borradas y que harían
+                            fallar la importación.</li>
+                        <li><strong>Configuración avanzada en la interfaz:</strong> secciones
+                            activables, varios bloques de características, avisos de campos
+                            obligatorios y sugerencia automática de hojas del Excel. Un script de
+                            Google Apps Script prepara la hoja de características en Google Sheets.</li>
+                        <li><strong>Calidad y despliegue:</strong> 238 tests automatizados con
+                            pytest, entorno de QA separado de producción con acceso restringido por
+                            lista de correos, flujo Git feature → qa → main y despliegue en Cloudflare
+                            Pages (frontend) y Railway (backend). Documentación técnica y manual de
+                            usuario con diagramas de arquitectura y de flujo.</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Python</span><span>FastAPI</span><span>Pydantic</span><span>openpyxl</span><span>pytest</span><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Tailwind</span><span>shadcn/ui</span><span>TanStack Query</span><span>Zustand</span><span>Supabase</span><span>Google Apps Script</span><span>Cloudflare Pages</span><span>Railway</span>
+                    </div>
+                </article>
+
                 <article class="card project">
                     <h3 class="project__title">NexonWorks</h3>
+                    <p class="project__role">Cofundador · Desarrollador</p>
                     <p class="project__desc">
-                        SaaS omnicanal que centraliza la atención al cliente en una única
-                        bandeja de entrada, con asistente de IA integrado. Construido sobre
-                        base open-source con desarrollo propio de funcionalidades premium.
+                        Empresa de Barcelona que he cofundado y en la que trabajo como desarrollador.
+                        Ayudamos a pymes a captar clientes y automatizar su parte comercial: webs
+                        orientadas a conversión, asistentes de WhatsApp que responden y cualifican
+                        clientes, reserva de citas, presupuestos en PDF e integraciones con Google
+                        Calendar, correo y CRM.
+                    </p>
+                    <div class="tags">
+                        <span>Desarrollo web</span><span>Automatización</span><span>n8n</span><span>IA</span><span>SEO</span>
+                    </div>
+                    <a class="link" href="https://nexonworks.es" target="_blank" rel="noopener">Visitar la web →</a>
+                </article>
+
+                <article class="card project">
+                    <h3 class="project__title">NexoNet</h3>
+                    <p class="project__desc">
+                        SaaS de atención al cliente para pymes que reúne en una sola bandeja
+                        compartida los mensajes del chat web, el correo (Gmail, Outlook, IMAP) y
+                        Telegram. Incluye asignación de conversaciones por agente o equipo,
+                        respuestas rápidas, notas internas, centro de ayuda e informes de tiempos
+                        de respuesta. Datos alojados en la UE y conforme al RGPD.
                     </p>
                     <div class="tags">
                         <span>Vue 3</span><span>Vite</span><span>Tailwind</span><span>Ruby on Rails</span><span>PostgreSQL</span><span>Sidekiq</span>
                     </div>
-                    <a class="link" href="https://nexonworks.es" target="_blank" rel="noopener">Visitar la web →</a>
+                    <a class="link" href="https://nexonet.nexonworks.es/" target="_blank" rel="noopener">Visitar la web →</a>
+                </article>
+
+                <article class="card project">
+                    <h3 class="project__title">AutoWorkspace</h3>
+                    <p class="project__desc">
+                        Herramienta gratuita y sin registro para abrir todo tu entorno de trabajo
+                        con un solo clic: webs (con el navegador y orden que elijas) y aplicaciones
+                        instaladas. Genera un pequeño script (.bat, .command, .sh o .py) que se
+                        puede revisar antes de ejecutar o poner en el inicio del sistema. Incluye
+                        plantillas por perfil: desarrollo, estudio, gaming, trading.
+                    </p>
+                    <div class="tags">
+                        <span>Windows</span><span>macOS</span><span>Linux</span><span>Scripting</span><span>Python</span>
+                    </div>
+                    <a class="link" href="https://autoworkspace.nexonworks.es/" target="_blank" rel="noopener">Visitar la web →</a>
+                </article>
+
+                <article class="card project">
+                    <h3 class="project__title">Apps iOS en la App Store</h3>
+                    <p class="project__desc">
+                        Aplicaciones móviles para iOS desarrolladas por mí y publicadas en la App Store:
+                        <strong>Marcador – Sigue tu puntaje</strong>, para registrar y gestionar
+                        puntuaciones, y <strong>Tajo – Horas trabajadas</strong>, para el registro
+                        y control de horas trabajadas.
+                    </p>
+                    <div class="tags">
+                        <span>iOS</span><span>App Store</span><span>Mobile</span>
+                    </div>
+                    <a class="link" href="https://apps.apple.com/es/app/marcador-sigue-tu-puntaje/id6756343556" target="_blank" rel="noopener">Marcador en la App Store →</a>
+                    &nbsp;·&nbsp;
+                    <a class="link" href="https://apps.apple.com/es/app/tajo-horas-trabajadas/id6798248650" target="_blank" rel="noopener">Tajo en la App Store →</a>
                 </article>
 
                 <article class="card project">
@@ -161,7 +274,7 @@
                     <div class="tags">
                         <span>React Native (Expo)</span><span>TypeScript</span><span>OpenAI SDK</span>
                     </div>
-                    <a class="link" href="https://flowbook.app" target="_blank" rel="noopener">Visitar la web →</a>
+                    <p class="project__desc"><em>La web ya no está disponible porque el dominio no se renovó.</em></p>
                 </article>
 
                 <article class="card project">
